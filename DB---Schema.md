@@ -1,4 +1,4 @@
 Database Schema
 ***
 
-![](file:///Users/nickgalluzzo/Desktop/Screen%20Shot%202020-01-08%20at%2012.11.57%20PM.png)
+![Schema for GreatReads Database](https://res.cloudinary.com/dguxqdu8p/image/upload/v1578503640/Screen_Shot_2020-01-08_at_12.11.57_PM_hmbmlm.png)
