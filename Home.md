@@ -1,1 +1,1 @@
-Welcome to the GreatReads wiki!
+Welcome to GreatReads!
